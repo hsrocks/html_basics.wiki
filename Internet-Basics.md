@@ -8,6 +8,7 @@ Let see the step we follow when we go to www.google.com
 * Our query gets submitted to our Internet Service Provider(ISP).
 * Within the ISP ,we have DNS that converts domain to IP.
 
+Note : To get the IP type nslookup www.google.com
 www.google.com -> 172.217.26.164
 
 ### 2. Then we make the request to that page
