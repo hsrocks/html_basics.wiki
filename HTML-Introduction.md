@@ -92,6 +92,47 @@ Look at basics.html for reference : https://github.com/hsrocks/html_basics/tree/
 
 ***
 
-> Note : In HTML5 every tag is semantic i.e what their structure will be .So in earlier HTML to do bold we use use <b> but now we call it <strong>
+> Note : In HTML5 every tag is semantic i.e what their structure will be .So in earlier HTML to do bold we use use `<b>` but now we call it `<strong>`
 
+# List
 
+Their are two types of list:
+1. Ordered List
+2. Unordered List
+
+## Ordered List
+
+```
+<ol>
+<li>First</li>
+<li>Second</li>
+</ol>
+```
+
+> Ordered list and un-ordered list does not mean anything on its own . They require the list items i.e `<li>` element
+
+## Unordered List
+
+```
+<ul>
+<li>First</li>
+<li>Second</li>
+</ul>
+```
+
+## Nested List 
+
+We can create list inside list
+
+```
+  <ol>
+      <li>First</li>
+      <li>Second
+        <ul>
+          <li>Nested Second-Element</li>
+        </ul>
+      </li>
+    </ol>
+```
+
+> Look at the example **list.html** on : https://github.com/hsrocks/html_basics/tree/master/html_basics
