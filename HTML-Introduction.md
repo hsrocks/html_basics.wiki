@@ -21,6 +21,8 @@ The hello is a text that is placed between the header text telling the browser i
 
 > Note : Whenever you got stuck do visit [MDN](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 
+***
+
 # BoilerPlate
 
 Every HTML has some code in common which is a BoilerPlate .BoilerPlate is the underlying structure that every HTML needs to have.
@@ -40,8 +42,9 @@ Every HTML has some code in common which is a BoilerPlate .BoilerPlate is the un
 
 **DOCTYPE** : Tells the browser which **version of HTML we are using** . In the above case we are telling that our HTML content uses HTML5 . In case my browser does not support HTML5 , it will let the browser enter in Standard mode and browser will interpret the supported feature of long established html in an HTML5 way while _ignoring the new features_.
 
-**HTML** : Root element .All element will be inside the HTML element
+**HTML** : Root element .All element will be inside the HTML element. HTML element is __followed by one HEAD and then BODY__ .
 
+**HEAD** : Provides the metadata information about our HTML like title, links or definition to scripts and style-sheets.
 **charset** : Tells character set we are using .**UTF-8** is recommended as it simplifies character handling in documents using different scripts.
 
 _Note_ : The charset uses 8 bit .This was done to tighten security and prevents some type of attacks
@@ -55,3 +58,18 @@ _UTF_ : UTF is Unicode Transformation Format which is standard and is used in HT
 |Unicode is a character set.|UTF is encoding|
 |Unicode is a list of characters having unique decimal numbers.For example : A = 65, B = 66, C = 67 etc|UTF translates them to binary form to store in computer. Eg "hello" is stored as: 01101000 01100101 01101100 01101100  01101111|
 
+**BODY** : Represents the content of the HTML documents. There can be only one body element  in HTML document.
+
+
+***
+
+
+# Comments
+
+'''
+<!-- Some Comment -->
+'''
+
+Comments are added to increase readability .  It does not do anything else.
+
+***
