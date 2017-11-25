@@ -37,3 +37,21 @@ Every HTML has some code in common which is a BoilerPlate .BoilerPlate is the un
 </html>
 
 ```
+
+**DOCTYPE** : Tells the browser which **version of HTML we are using** . In the above case we are telling that our HTML content uses HTML5 . In case my browser does not support HTML5 , it will let the browser enter in Standard mode and browser will interpret the supported feature of long established html in an HTML5 way while _ignoring the new features_.
+
+**HTML** : Root element .All element will be inside the HTML element
+
+**charset** : Tells character set we are using .**UTF-8** is recommended as it simplifies character handling in documents using different scripts.
+
+_Note_ : The charset uses 8 bit .This was done to tighten security and prevents some type of attacks
+
+_UTF_ : UTF is Unicode Transformation Format which is standard and is used in HTML, XML, Java, JavaScript, E-mail, ASP, PHP, etc. UTF-8 can represent any character in the Unicode standard. UTF-8 is backwards compatible with ASCII. UTF-8 is the preferred encoding for e-mail and web pages
+
+**Unicode vs UTF**
+
+|Unicode|UTF|
+|-------|---|
+|Unicode is a character set.|UTF is encoding|
+|Unicode is a list of characters having unique decimal numbers.For example : A = 65, B = 66, C = 67 etc|UTF translates them to binary form to store in computer. Eg "hello" is stored as: 01101000 01100101 01101100 01101100  01101111|
+
