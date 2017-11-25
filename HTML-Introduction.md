@@ -6,9 +6,9 @@ Html allows to hyperlink i.e linking the documents together that can be directly
 
 **The general rule for HTML**
 
-`
- <tag>Some Text</tag>
-`
+
+`<tag>Some Text</tag>`
+
 The content in HTML is put between the opening closing tags
 
 Eg.
@@ -50,6 +50,7 @@ _Note_ : The charset uses 8 bit .This was done to tighten security and prevents 
 -Title-: Title tag content is displayed on the title bar of the browser and it also help the search engines for displaying the content .Eg.
 
 
+
 _UTF_ : UTF is Unicode Transformation Format which is standard and is used in HTML, XML, Java, JavaScript, E-mail, ASP, PHP, etc. UTF-8 can represent any character in the Unicode standard. UTF-8 is backwards compatible with ASCII. UTF-8 is the preferred encoding for e-mail and web pages
 
 **Unicode vs UTF**
@@ -67,9 +68,9 @@ _UTF_ : UTF is Unicode Transformation Format which is standard and is used in HT
 
 # Comments
 
-'''
+```
 <!-- Some Comment -->
-'''
+```
 
 Comments are added to increase readability .  It does not do anything else.
 
