@@ -88,5 +88,10 @@ These elements begins on new line . Example p, h1 , h2, h3, div ,form , hr, tabl
 
 These elements do not begin on new line . It can contain data and other inline element . Eg img,button,input,label etc.
 
+Look at basics.html for reference : https://github.com/hsrocks/html_basics/tree/master/html_basics
+
 ***
+
+> Note : In HTML5 every tag is semantic i.e what their structure will be .So in earlier HTML to do bold we use use <b> but now we call it <strong>
+
 
