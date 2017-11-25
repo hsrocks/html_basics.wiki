@@ -77,3 +77,16 @@ _UTF_ : UTF is Unicode Transformation Format which is standard and is used in HT
 Comments are added to increase readability .  It does not do anything else.
 
 ***
+
+# Block Level Elements
+
+These elements begins on new line . Example p, h1 , h2, h3, div ,form , hr, table . It can contain other block level and inline element
+
+***
+
+# Inline Elements
+
+These elements do not begin on new line . It can contain data and other inline element . Eg img,button,input,label etc.
+
+***
+
