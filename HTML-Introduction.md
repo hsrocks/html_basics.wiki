@@ -136,3 +136,10 @@ We can create list inside list
 ```
 
 > Look at the example **list.html** on : https://github.com/hsrocks/html_basics/tree/master/html_basics
+
+***
+
+#Div(HTML Document Division Tag) And Span Tag
+
+* They are used to grouping elements together for styling purpose.
+* div is a block level generic container whereas span is a inline container .Thats the key difference between two
