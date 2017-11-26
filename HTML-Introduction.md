@@ -143,3 +143,5 @@ We can create list inside list
 
 * They are used to grouping elements together for styling purpose.
 * div is a block level generic container whereas span is a inline container .Thats the key difference between two
+
+> Look at the example **div-span.html** on : https://github.com/hsrocks/html_basics/tree/master/html_basics
